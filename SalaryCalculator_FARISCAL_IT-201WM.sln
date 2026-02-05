@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalaryCalculator_FARISCAL_IT-201WM", "SalaryCalculator_FARISCAL_IT-201WM\SalaryCalculator_FARISCAL_IT-201WM.csproj", "{03587525-B472-458D-92CF-D4208A3B3F52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03587525-B472-458D-92CF-D4208A3B3F52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03587525-B472-458D-92CF-D4208A3B3F52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03587525-B472-458D-92CF-D4208A3B3F52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03587525-B472-458D-92CF-D4208A3B3F52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF9E47FC-8207-45FC-8BF4-A5E0AC3E10C3}
+	EndGlobalSection
+EndGlobal
